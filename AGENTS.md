@@ -26,3 +26,14 @@ in the estate-keys skill. Dogfood before writing: `gh search code --owner WyattA
 
 - (lessons that cost real debugging time)
 <!-- end hand-authored -->
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Package spec | `SPEC.md` |
+| Lean source | `lean/src/Accounting.lean` |
+| Build definition | `lean/lakefile.toml` |
+| Iteration log | `ITERATIONS.md` |
+| Pattern adoption | `PATTERN_ADOPTION.md` |
+| History | `CHANGELOG.md` |

@@ -1,12 +1,10 @@
 # accounting-spec
 
-> The formal specification and machine-checked Lean 4 proofs for the
-> WyattAu accounting estate: integer-minor-unit algebra, posting monoid,
-> balance conservation, reversal cancellation, rounding, hash-chain
-> tamper detection, each with its Rust mapping.
+> <!-- gen-agents-md v1 managed: begin (regenerate with scripts/gen-agents-md.py) --> Generated 2026-12-09 from engineering-standards/estate.yml.
 
-- [SPEC](SPEC.md): the normative specification; theorems proven in
-  `lean/src/Accounting.lean`
-- [lean/](lean/): Lean 4 core + `omega`; `sorry`-free build is the gate
-- [ITERATIONS](ITERATIONS.md): research loop log
-- [README](README.md): why, layout, proof-checking procedure
+- [CHANGELOG.md](CHANGELOG.md)
+- [ITERATIONS.md](ITERATIONS.md)
+- [PATTERN_ADOPTION.md](PATTERN_ADOPTION.md)
+- [SPEC.md](SPEC.md)
+- [lakefile.toml](lean/lakefile.toml)
+- [Accounting.lean](lean/src/Accounting.lean)
